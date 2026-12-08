@@ -1,0 +1,15 @@
+import time
+
+def contar_mississippi(limite: int = 5) -> None:
+    """
+    Realiza uma contagem de segundos utilizando a expressão 'Mississippi'
+    para simular o tempo real de um relógio.
+    """
+    for i in range(1, limite + 1):
+        print(f"{i} Mississippi")
+        time.sleep(1)
+
+    print("Pronto ou não, aqui vou eu!")
+
+if __name__ == "__main__":
+    contar_mississippi()
